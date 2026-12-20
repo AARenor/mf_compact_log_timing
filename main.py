@@ -1,4 +1,4 @@
 import os,re
-f,=os.listdir('/input')
-n=sum(map(int,re.findall(r'took=(\d{1,30})ms',open('/input/'+f).read())))
-open('/output/'+f[:-2]+'out','w').write(str(n))
+f, =os.listdir('/input')
+c=sum(map(int,re.findall(r'took=(\d{1,30})ms',open('/input/'+f).read())))
+open('/output/'+f[:-2]+'out','w').write(str(c))
